@@ -1,0 +1,89 @@
+{
+  "env": {
+    "physics": {
+      "gravity": 9.81,
+      "height": 40.0,
+      "leg_span": 10.0,
+      "dry_mass": 22000.0,
+      "fuel_mass": 3000.0,
+      "max_thrust": 600000.0,
+      "isp": 282.0,
+      "max_gimbal": 0.14,
+      "rho0": 1.225,
+      "scale_height": 8500.0,
+      "cda_axial": 8.6,
+      "cda_lateral": 180.0
+    },
+    "reward": {
+      "w_x": 50.0,
+      "w_vx": 25.0,
+      "w_angle": 30.0,
+      "w_omega": 10.0,
+      "w_vy": 40.0,
+      "w_up": 40.0,
+      "w_h": 20.0,
+      "brake_decel": 10.0,
+      "fuel_cost": 100.0,
+      "success_reward": 100.0,
+      "fuel_bonus": 20.0,
+      "crash_penalty": -100.0,
+      "scale": 0.1
+    },
+    "dt": 0.02,
+    "action_repeat": 5,
+    "max_steps": 400,
+    "pad_width": 40.0,
+    "max_abs_x": 400.0,
+    "max_altitude": 900.0,
+    "init_x": [
+      -100.0,
+      100.0
+    ],
+    "init_y": [
+      400.0,
+      600.0
+    ],
+    "init_vx": [
+      -15.0,
+      15.0
+    ],
+    "init_vy": [
+      -70.0,
+      -30.0
+    ],
+    "init_theta": [
+      -0.1,
+      0.1
+    ],
+    "init_omega": [
+      -0.02,
+      0.02
+    ],
+    "max_land_vy": 3.0,
+    "max_land_vx": 2.0,
+    "max_land_tilt": 0.1,
+    "max_land_omega": 0.2
+  },
+  "train": {
+    "total_timesteps": 800000,
+    "n_envs": 8,
+    "seed": 0,
+    "learning_rate": 3e-05,
+    "n_steps": 512,
+    "batch_size": 512,
+    "n_epochs": 10,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "target_kl": 0.02,
+    "net_arch": [
+      128,
+      128
+    ],
+    "eval_freq": 50000,
+    "n_eval_episodes": 30,
+    "device": "cpu",
+    "log_dir": "runs"
+  }
+}

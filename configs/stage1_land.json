@@ -1,0 +1,13 @@
+{
+  "env": {
+    "reward": {
+      "fuel_cost": 20.0
+    }
+  },
+  "train": {
+    "learning_rate": 0.0002,
+    "log_std_init": 0.0,
+    "eval_freq": 50000,
+    "n_eval_episodes": 30
+  }
+}

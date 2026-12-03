@@ -1,0 +1,48 @@
+{
+  "episodes": 200,
+  "success_rate": 0.92,
+  "outcomes": {
+    "success": 184,
+    "crash": 16
+  },
+  "fuel_used_kg": {
+    "mean": 2348.2578099585985,
+    "std": 167.8211272559387
+  },
+  "fuel_used_pct_of_tank": {
+    "mean": 78.27526033195329,
+    "std": 5.594037575197957
+  },
+  "fuel_used_successful_kg": {
+    "mean": 2357.659031574849,
+    "std": 167.87268135451538
+  },
+  "landing_vertical_speed_ms": {
+    "mean": 1.0385209388952794,
+    "std": 0.3881864207617634
+  },
+  "landing_horizontal_speed_ms": {
+    "mean": 1.1924877398249312,
+    "std": 0.5608207087666652
+  },
+  "landing_speed_ms": {
+    "mean": 1.6775344867178896,
+    "std": 0.3894089889489264
+  },
+  "landing_speed_successful_ms": {
+    "mean": 1.6008430768023474,
+    "std": 0.2758985730995617
+  },
+  "pad_offset_m": {
+    "mean": 6.128867511393906,
+    "std": 3.274695882970326
+  },
+  "episode_return": {
+    "mean": 5.8773054709928445,
+    "std": 5.775531144226736
+  },
+  "flight_time_s": {
+    "mean": 24.448399999999566,
+    "std": 1.8737111410246379
+  }
+}
